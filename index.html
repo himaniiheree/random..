@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTS: The 2026 Digital Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-left">
+          <div class="logo-wrapper" onclick="toggleLogo()">
+            <img id="logo-img" src="btslogo.jpg" alt="BTS Logo" class="nav-logo" width="60" 
+            height="60">
+        </div>
+            
+            <div class="nav-links">
+                <a href="https://weverse.io/bts/highlight" target="_blank" class="nav-item">Weverse</a>
+                <a href="https://ibighit.com/en/bts/profile/" target="_blank" class="nav-item">BigHit Music</a>
+            </div>
+        </div>
+    </div>
+</nav>
+  <div class="main-layout">
+    <div class="side-content left">
+        <img src="1.jpg" alt="bts left" class="side-img">
+    </div>
+
+    <div class="center-video">
+        <video id="main-video" src="2.mp4" controls autoplay muted loop></video>
+    </div>
+
+    <div class="side-content right">
+        <img src="2.jpg" alt="bts right" class="side-img">
+    </div>
+</div>
+
+  <div class="side-by-side glass-card">
+     <div class="video-container">
+        <video src="1.mp4" controls></video>
+     </div>
+     <div class="text-container">
+        <h2>The Global Phenomenon</h2>
+        <p>BTS (Bangtan Sonyeondan), also known as the Bangtan Boys, is a South Korean group formed in 2010. Consisting of Jin, Suga, J-Hope, RM, Jimin, V, and Jung Kook, they have transcended music to become global cultural icons. Their lyrics focus on mental health, self-love, and individualism, creating an alternate universe storyline that connects millions of fans worldwide (ARMY).</p>
+     </div>
+  </div>
+
+  <div class="video-grid">
+      <video id="video-3" src="3.mp4" controls></video>
+      <video id="video-4" src="4.mp4" controls></video>
+  </div>
+
+  <div class="links-section">
+    <div class="video-promo">
+        <video id="video-5" src="5.mp4" controls></video>
+    </div>
+    <div class="links-container">
+        <h2 class="section-title">Explore the Eras</h2>
+        <a href="2010-2014.html" class="era-link"><span>01</span> 2010–2014: The Beginning</a>
+        <a href="2014-2017.html" class="era-link"><span>02</span> 2014–2017: Skool Luv Affair</a>
+        <a href="2018-2020.html" class="era-link"><span>03</span> 2018–2020: Global Dominance</a>
+        <a href="2021.html" class="era-link"><span>04</span> 2021: Butter & Proof</a>
+        <a href="military.html" class="era-link"><span>05</span> Military Service & Renewal</a>
+        <a href="return from military.html" class="era-link"><span>06</span> 2026: The Arirang Era</a>
+    </div>
+  </div>
+
+  <div class="audio-video-section glass-card">
+    <div class="audio-playlist">
+      <h3 class="playlist-title">SOME BEST SONGS</h3>
+      
+      <div class="track-card">
+          <div class="track-info">
+              <span class="track-number">01</span>
+              <div class="song-details">
+                  <p class="song-name">Swim</p>
+                  <p class="album-name">Arirang (2026)</p>
+              </div>
+          </div>
+          <audio src="audio1.mp3" controls></audio>
+      </div>
+  
+      <div class="track-card">
+          <div class="track-info">
+              <span class="track-number">02</span>
+              <div class="song-details">
+                  <p class="song-name">Spring Day</p>
+                  <p class="album-name">You Never Walk Alone</p>
+              </div>
+          </div>
+          <audio src="audio2.mp3" controls></audio>
+      </div>
+  
+      <div class="track-card">
+          <div class="track-info">
+              <span class="track-number">03</span>
+              <div class="song-details">
+                  <p class="song-name">ON</p>
+                  <p class="album-name">MOTS: 7</p>
+              </div>
+          </div>
+          <audio src="audio3.mp3" controls></audio>
+      </div>
+  
+      <div class="track-card">
+          <div class="track-info">
+              <span class="track-number">04</span>
+              <div class="song-details">
+                  <p class="song-name">Fake Love</p>
+                  <p class="album-name">LY: Tear</p>
+              </div>
+          </div>
+          <audio src="audio4.mp3" controls></audio>
+      </div>
+  
+      <div class="track-card">
+          <div class="track-info">
+              <span class="track-number">05</span>
+              <div class="song-details">
+                  <p class="song-name">Body to Body</p>
+                  <p class="album-name">Arirang (2026)</p>
+              </div>
+          </div>
+          <audio src="audio5.mp3" controls></audio>
+      </div>
+  
+      <div class="track-card">
+          <div class="track-info">
+              <span class="track-number">06</span>
+              <div class="song-details">
+                  <p class="song-name">Magic Shop</p>
+                  <p class="album-name">LY: Answer</p>
+              </div>
+          </div>
+          <audio src="audio6.mp3" controls></audio>
+      </div>
+  </div>
+    <div class="video-focus">
+        <video class="video-6" src="6.mp4" controls></video>
+    </div>
+  </div>
+ 
+  <footer>© All Copyrights reserved | 2026 | HIMANI</footer>
+  <script>
+    function toggleLogo() {
+    const logo = document.getElementById('logo-img');
+    const wrapper = logo.parentElement;
+    
+    // Check if we are currently on BTS
+    if (logo.src.toLowerCase().includes('btslogo')) {
+        logo.src = 'armylogo.jpg';
+        wrapper.style.borderColor = '#ff9f43'; // Orange glow for ARMY
+    } else {
+        logo.src = 'btslogo.jpg';
+        wrapper.style.borderColor = '#bb86fc'; // Purple glow for BTS
+    }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2021–2022: The Record-Breaking Anthology Era</title>
+    <style>
+        /* Modern Legend Styles */
+        body {
+            background-color: #fdfdfd;
+            color: #2c3e50;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.8;
+        }
+
+        .header-section {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+        }
+
+        .header-section h1 {
+            font-size: 3rem;
+            margin: 0;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: -40px auto 60px;
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 15px 45px rgba(0,0,0,0.08);
+        }
+
+        /* FIXED: Era Image Placeholder to show FULL image */
+        .image-frame {
+            width: 100%;
+            height: auto; /* Changed from fixed 400px */
+            min-height: 200px;
+            max-height: 600px; /* Prevents portrait images from being too long */
+            background: #1a1a1a; /* Dark background looks better for webtoon art */
+            border-radius: 15px;
+            margin-bottom: 35px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #e1e1e1;
+            overflow: hidden;
+        }
+
+        .image-frame img {
+            max-width: 100%;
+            max-height: 600px;
+            width: auto;
+            height: auto;
+            object-fit: contain; /* FIXED: Full visibility */
+            display: block;
+        }
+
+        /* Timeline Items */
+        .timeline-entry {
+            border-left: 3px solid #2c5364;
+            padding-left: 25px;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .timeline-entry::before {
+            content: '';
+            position: absolute;
+            left: -9px;
+            top: 5px;
+            width: 15px;
+            height: 15px;
+            background: #2c5364;
+            border-radius: 50%;
+        }
+
+        h3 {
+            color: #2c5364;
+            margin-top: 0;
+            font-size: 1.5rem;
+        }
+
+        p {
+            font-size: 1.1rem;
+            color: #34495e;
+            text-align: justify;
+        }
+
+        /* Highlight box for "My Universe" / "Butter" */
+        .highlight-card {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 30px 0;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            border: 1px solid #eee;
+        }
+
+        .highlight-card .icon {
+            font-size: 2.5rem;
+        }
+
+        .back-btn {
+            display: block;
+            width: fit-content;
+            margin: 40px auto 0;
+            padding: 12px 30px;
+            background: #2c5364;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #000;
+            transform: translateY(-3px);
+        }
+
+        @media (max-width: 768px) {
+            .container { padding: 25px; margin-top: -20px; }
+            .header-section h1 { font-size: 1.8rem; }
+            .image-frame { max-height: 400px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header-section">
+    <h1>Anthology & Global Impact</h1>
+</div>
+
+<div class="container">
+    <div class="image-frame">
+       <img src="2021(1).jpg" alt="BTS 2021 Era">
+    </div>
+
+    <div class="timeline-entry">
+        <h3>2021: Smooth Like Butter</h3>
+        <p>
+            In May 2021, BTS released <strong>"Butter"</strong>, which debuted at #1 on the Hot 100. It made them the quickest act to achieve four chart-toppers since Justin Timberlake. This was followed by <strong>"Permission to Dance"</strong> and the legendary collaboration with <strong>Coldplay</strong>, "My Universe," which debuted at #1.
+        </p>
+    </div>
+
+    <div class="highlight-card">
+        <div class="icon">🏆</div>
+        <div>
+            <strong>Billboard Record:</strong> As of 2022, BTS became the most-nominated and most-awarded group in Billboard Music Awards history!
+        </div>
+    </div>
+
+    <div class="timeline-entry">
+        <h3>2022: Proof & The New Chapter</h3>
+        <p>
+            June 2022 marked the release of <strong>Proof</strong>, a massive three-CD anthology album. During their 9th anniversary, the group announced a temporary suspension of group activities to focus on solo projects.
+        </p>
+    </div>
+
+    <div class="image-frame">
+        <img src="2021(2).jpg" alt="BTS 7Fates Chakho">
+    </div>
+
+    <div class="timeline-entry">
+        <h3>Beyond Music: 7Fates & Busan</h3>
+        <p>
+            The BTS brand expanded into new media with the launch of <strong>7Fates: Chakho</strong>, which became the highest-viewed title ever on Webtoon. The year concluded with the massive <strong>Yet to Come in Busan</strong> benefit concert.
+        </p>
+    </div>
+
+    <a href="home.html" class="back-btn">← Back to Journey</a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,361 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* 2026 Modern Gradient Background */
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    padding: 20px;
+    overflow-x: hidden;
+}
+.navbar {
+    width: 100%;
+    position: fixed; /* Changed from sticky to fixed for a stronger test */
+    top: 0;
+    left: 0;
+    z-index: 99999 !important; /* Forces it above EVERYTHING else */
+    background: #0f0c29; /* Solid dark color to prevent transparency issues */
+    display: flex;
+    align-items: center;
+    height: 70px;
+    padding: 0 50px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.logo-wrapper {
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    background: transparent !important; /* Ensures no white box from CSS */
+    overflow: hidden;
+}
+
+.nav-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block !important;
+    filter: none !important; /* This removes any 'invert' or 'brightness' that hides JPGs */
+}
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.logo-container {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.logo-container:active {
+    transform: scale(0.9); /* Squish effect when clicked */
+}
+
+.nav-logo {
+    height: 40px;
+    width: auto;
+    filter: brightness(0) invert(1); /* Makes black logos white to fit the dark theme */
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #e0e0e0;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.nav-item:hover {
+    color: #bb86fc;
+    text-shadow: 0 0 10px rgba(187, 134, 252, 0.5);
+}
+.logo-wrapper:hover {
+    transform: scale(1.1); /* Gently grows when you hover */
+    filter: drop-shadow(0 0 8px #bb86fc); /* Adds a purple glow */
+    transition: 0.3s ease;
+}
+
+
+/* HERO SECTION Overhaul */
+.main-layout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 15px;
+    margin: 40px 0;
+}
+
+.side-img {
+    height: 600px;
+    width: 250px;
+    border-radius: 30px;
+    object-fit: cover;
+    opacity: 0.7;
+    transition: 0.5s;
+    filter: grayscale(50%);
+}
+
+.side-img:hover {
+    opacity: 1;
+    filter: grayscale(0%);
+    transform: scale(1.02);
+}
+
+#main-video {
+    height: 600px;
+    border-radius: 40px;
+    border: 2px solid rgba(255,255,255,0.2);
+    box-shadow: 0 0 50px rgba(0,0,0,0.5);
+}
+
+/* Glassmorphism Cards */
+.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    padding: 40px;
+    margin: 50px auto;
+    max-width: 1200px;
+}
+
+.side-by-side {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.video-container video {
+    width: 500px;
+    border-radius: 20px;
+}
+
+.text-container h2 {
+    color: #bb86fc;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+/* Link Section Makeover */
+.links-section {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin: 80px 0;
+    padding: 0 50px;
+}
+
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    border-left: 5px solid #bb86fc;
+    padding-left: 15px;
+}
+
+.era-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #e0e0e0;
+    background: rgba(255,255,255,0.05);
+    padding: 15px 25px;
+    border-radius: 15px;
+    margin-bottom: 12px;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.era-link span {
+    color: #bb86fc;
+    font-weight: bold;
+    margin-right: 15px;
+    font-size: 1.2rem;
+}
+
+.era-link:hover {
+    background: #bb86fc;
+    color: #000;
+    transform: translateX(10px);
+}
+
+/* Audio/Video Multimedia Lounge */
+.audio-video-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.audio-playlist {
+    flex: 1;
+}
+
+audio {
+    width: 100%;
+    margin-bottom: 15px;
+    filter: invert(1); /* Makes audio player match dark theme */
+}
+
+.video-6 {
+    width: 600px;
+    border-radius: 20px;
+    border: none;
+    
+}
+
+/* Grid for middle videos */
+.video-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 50px 0;
+}
+
+.video-grid video {
+    width: 45%;
+    border-radius: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 50px;
+    color: #777;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+}
+
+/* Mobile Fixes */
+@media (max-width: 1000px) {
+    .side-by-side, .links-section, .audio-video-section {
+        flex-direction: column;
+        text-align: center;
+    }
+    .side-img { display: none; }
+    .video-6, .video-container video, #video-5 { width: 100%; }
+}
+/* Container for the whole playlist */
+.audio-playlist {
+    flex: 1;
+    max-width: 550px;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 30px;
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Individual Song Row */
+.track-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.track-card:hover {
+    background: rgba(187, 134, 252, 0.1);
+    transform: scale(1.02);
+}
+
+/* Song Info Layout */
+.track-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex: 1;
+}
+
+.track-number {
+    font-family: 'Courier New', monospace;
+    color: #bb86fc;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.song-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.song-name {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #fff;
+    margin: 0 !important;
+}
+
+.album-name {
+    font-size: 0.75rem;
+    color: #bb86fc;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 !important;
+}
+
+/* THE FIX: Minimalist Audio Player */
+audio {
+    width: 220px; /* Smaller width makes it look less bulky */
+    height: 30px;
+    opacity: 0.4; /* Fades into background until hovered */
+    transition: opacity 0.3s;
+    filter: invert(100%) hue-rotate(270deg) brightness(1.2); /* Soft purple tint */
+}
+
+.track-card:hover audio {
+    opacity: 1;
+}
+
+/* Mobile Fix */
+/* This triggers for any screen smaller than 768px (Tablets and Phones) */
+@media (max-width: 768px) {
+    
+    /* 1. Make the container fill the screen width */
+    .container {
+        width: 95%; 
+        padding: 10px;
+        margin: 10px auto;
+    }
+
+    /* 2. Fix the Glassmorphism transparency for mobile performance */
+    .glass-card {
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+    }
+
+    /* 3. Stack your elements vertically instead of side-by-side */
+    .flex-container {
+        flex-direction: column;
+    }
+
+    /* 4. Adjust font sizes so they aren't too big */
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    /* 5. Make videos/images responsive */
+    video, img {
+        width: 100%;
+        height: auto;
+    }
+}
